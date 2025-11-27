@@ -3,3 +3,5 @@
 - A função desse projeto é um software capaz de receber informações dos atletas por atributos. Está totalmente ligado ao último projeto
 - Conseguir fazer a maioria dos códigos e pesquisei alguns metodos novos.
 
+27.11.2025
+
